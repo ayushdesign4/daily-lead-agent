@@ -190,3 +190,4 @@ date,status,target,delivered,reason,run_id
 2026-11-29,NO_LEADS_AVAILABLE,200,0,No leads available. Credit exhausted: False,RUN-2ADCE9BF
 2026-11-30,PREPARED,200,0,Prepared queue with 0 leads.,RUN-FA303FCE
 2026-11-30,NO_LEADS_AVAILABLE,200,0,No leads available. Credit exhausted: False,RUN-90D914CF
+2026-11-30,NO_LEADS_AVAILABLE,200,0,No leads available. Credit exhausted: False,RUN-D0E4B0C8
