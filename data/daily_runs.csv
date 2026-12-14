@@ -229,3 +229,4 @@ date,status,target,delivered,reason,run_id
 2026-12-14,NO_LEADS_AVAILABLE,200,0,No leads available. Credit exhausted: False,RUN-6F99D728
 2026-12-14,PREPARED,200,0,Prepared queue with 0 leads.,RUN-84B48070
 2026-12-14,NO_LEADS_AVAILABLE,200,0,No leads available. Credit exhausted: False,RUN-A2398A71
+2026-12-15,NO_LEADS_AVAILABLE,200,0,No leads available. Credit exhausted: False,RUN-526B5ABF
