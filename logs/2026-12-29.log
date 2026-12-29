@@ -1,0 +1,7 @@
+[2026-12-29 02:35:50] [INFO] ============================================================
+[2026-12-29 02:35:50] [INFO] Starting Daily Lead Agent | Run ID: RUN-B00F570B | Date: 2026-12-29 IST
+[2026-12-29 02:35:50] [INFO] Target: 200 leads | Mode: prepare | Dry Run: False
+[2026-12-29 02:35:50] [INFO] Starting pending queue size: 0
+[2026-12-29 02:35:50] [INFO] --- Starting Apify Batch 1 (Shortage: 200) ---
+[2026-12-29 02:35:50] [WARNING] No unused niches available in pool. Stopping search.
+[2026-12-29 02:35:50] [INFO] Overnight preparation run complete. Daily email is scheduled for 11:00 AM IST.
