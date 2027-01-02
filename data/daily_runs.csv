@@ -285,3 +285,4 @@ date,status,target,delivered,reason,run_id
 2027-01-01,NO_LEADS_AVAILABLE,200,0,No leads available. Credit exhausted: False,RUN-FFF25303
 2027-01-01,NO_LEADS_AVAILABLE,200,0,No leads available. Credit exhausted: False,RUN-8CE8194F
 2027-01-02,PREPARED,200,0,Prepared queue with 0 leads.,RUN-AD87163F
+2027-01-02,NO_LEADS_AVAILABLE,200,0,No leads available. Credit exhausted: False,RUN-EC0D2F78
