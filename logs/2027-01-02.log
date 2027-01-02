@@ -1,0 +1,7 @@
+[2027-01-02 00:55:09] [INFO] ============================================================
+[2027-01-02 00:55:09] [INFO] Starting Daily Lead Agent | Run ID: RUN-AD87163F | Date: 2027-01-02 IST
+[2027-01-02 00:55:09] [INFO] Target: 200 leads | Mode: prepare | Dry Run: False
+[2027-01-02 00:55:09] [INFO] Starting pending queue size: 0
+[2027-01-02 00:55:09] [INFO] --- Starting Apify Batch 1 (Shortage: 200) ---
+[2027-01-02 00:55:10] [WARNING] No unused niches available in pool. Stopping search.
+[2027-01-02 00:55:10] [INFO] Overnight preparation run complete. Daily email is scheduled for 11:00 AM IST.
